@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sumaiya Akter Shraboni</title>
+    <meta
+      name="description"
+      content="Portfolio of Most. Sumaiya Akter Shraboni, a software engineering undergraduate majoring in cybersecurity: research, projects, skills, certificates and contact."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg id="thread" aria-hidden="true"></svg>
+
+    <header class="band" id="top">
+      <canvas id="dim" aria-hidden="true"></canvas><canvas id="lit" aria-hidden="true"></canvas>
+      <nav aria-label="Sections">
+        <a href="#research">Research</a><a href="#projects">Projects</a><a href="#skills">Skills</a
+        ><a href="#education">Education</a><a href="#certificates">Certificates</a
+        ><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="open">
+        <div class="say">
+          <h1><span class="m">Most. Sumaiya Akter</span><span>Shraboni</span></h1>
+          <p class="role">Software engineering undergraduate, majoring in cybersecurity</p>
+          <p>
+            I build software, co-author machine learning research, and study digital forensics, network
+            security and vulnerability assessment. I am looking for hands-on industry experience in security.
+          </p>
+          <div class="acts">
+            <a class="btn" href="#contact">Get in touch</a
+            ><a class="btn alt" href="https://doi.org/10.1007/s44370-026-00046-z">Read my published paper</a>
+          </div>
+          <p id="hint" aria-live="polite">
+            Move the light across the print. Six of my skills are hidden in it.
+          </p>
+        </div>
+        <div class="me">
+          <img
+            src="images/portrait.webp"
+            width="820"
+            height="1099"
+            alt="Portrait of Sumaiya Akter Shraboni"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="band" id="research">
+        <h2>Research</h2>
+        <div class="desk" id="papers"></div>
+        <div class="rest" id="papers2"></div>
+      </section>
+
+      <section class="band" id="projects">
+        <h2>Projects</h2>
+        <div class="lab">
+          <div class="mon">
+            <svg
+              viewBox="0 0 640 500"
+              role="img"
+              aria-label="A monitor showing an illustration of the chosen project"
+            >
+              <defs>
+                <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#1746d1" />
+                  <stop offset="1" stop-color="#0a1f5c" />
+                </linearGradient>
+                <clipPath id="sc"><rect x="22" y="22" width="596" height="366" rx="8" /></clipPath>
+              </defs>
+              <path fill="#030a20" d="M270 404H370L386 474H254Z" />
+              <rect x="196" y="470" width="248" height="16" rx="8" fill="#dce9ff" />
+              <rect width="640" height="414" rx="20" fill="#030a20" />
+              <rect
+                x="3"
+                y="3"
+                width="634"
+                height="408"
+                rx="18"
+                fill="none"
+                stroke="#5f9dff"
+                stroke-width="2"
+              />
+              <g clip-path="url(#sc)">
+                <path fill="url(#gl)" d="M0 0H640V400H0Z" />
+                <g id="scr"></g>
+                <path fill="#fff" opacity=".06" d="M22 22H330L150 388H22Z" />
+              </g>
+            </svg>
+          </div>
+          <div class="pick" id="pick" role="group" aria-label="Choose a project"></div>
+        </div>
+      </section>
+
+      <section class="band" id="skills">
+        <h2>Skills</h2>
+        <div class="whorl">
+          <div class="wp">
+            <svg
+              id="wp"
+              viewBox="10 -6 580 660"
+              role="img"
+              aria-label="A fingerprint whose ridges are written out of the skills listed beside it"
+            ></svg>
+            <div class="lens" id="lens"></div>
+          </div>
+          <div id="sets">
+            <div class="set">
+              <h3>Cybersecurity</h3>
+              <div>
+                <button type="button" aria-pressed="false" data-g="0">Network security</button
+                ><button type="button" aria-pressed="false" data-g="0">Digital forensics</button
+                ><button type="button" aria-pressed="false" data-g="0">
+                  Threat and vulnerability concepts</button
+                ><button type="button" aria-pressed="false" data-g="0">Incident response fundamentals</button>
+              </div>
+              <p class="why"></p>
+            </div>
+            <div class="set">
+              <h3>Operating systems</h3>
+              <div>
+                <button type="button" aria-pressed="false" data-g="1">Windows</button
+                ><button type="button" aria-pressed="false" data-g="1">Linux</button
+                ><button type="button" aria-pressed="false" data-g="1">Kali Linux</button>
+              </div>
+              <p class="why"></p>
+            </div>
+            <div class="set">
+              <h3>Programming</h3>
+              <div>
+                <button type="button" aria-pressed="false" data-g="2">Python</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="2"
+                  class="used"
+                  data-e="Used to build the Library Management System"
+                >
+                  C</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="2"
+                  class="used"
+                  data-e="Used to design the Hospital Management System"
+                >
+                  Java</button
+                ><button type="button" aria-pressed="false" data-g="2">SQL</button>
+              </div>
+              <p class="why"></p>
+            </div>
+            <div class="set">
+              <h3>Web development</h3>
+              <div>
+                <button type="button" aria-pressed="false" data-g="3">HTML</button
+                ><button type="button" aria-pressed="false" data-g="3">CSS</button
+                ><button type="button" aria-pressed="false" data-g="3">JavaScript</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="3"
+                  class="used"
+                  data-e="Used in PageOver, our project analysis platform"
+                >
+                  React</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="3"
+                  class="used"
+                  data-e="Used in PageOver, our project analysis platform"
+                >
+                  TypeScript</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="3"
+                  class="used"
+                  data-e="Used in PageOver, our project analysis platform"
+                >
+                  Tailwind CSS
+                </button>
+              </div>
+              <p class="why"></p>
+            </div>
+            <div class="set">
+              <h3>Tools and APIs</h3>
+              <div>
+                <button type="button" aria-pressed="false" data-g="4">Git</button
+                ><button type="button" aria-pressed="false" data-g="4">GitHub</button
+                ><button type="button" aria-pressed="false" data-g="4">MySQL</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="4"
+                  class="used"
+                  data-e="Guided cybersecurity labs and learning paths"
+                >
+                  TryHackMe</button
+                ><button type="button" aria-pressed="false" data-g="4">REST API</button
+                ><button
+                  type="button"
+                  aria-pressed="false"
+                  data-g="4"
+                  class="used"
+                  data-e="Used in PageOver, our project analysis platform"
+                >
+                  GitHub REST API
+                </button>
+              </div>
+              <p class="why"></p>
+            </div>
+            <p class="key">Filled skills link to a project or training of mine.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="education">
+        <h2>Education</h2>
+        <ol class="dials">
+          <li>
+            <div class="dial" data-v="1">
+              <b><span>5.00</span><small>GPA of 5.00</small></b>
+            </div>
+            <div class="txt">
+              <h3>Secondary School Certificate</h3>
+              <p class="lo">Barisal B.L High School, Gaibandha, 2020</p>
+            </div>
+          </li>
+          <li>
+            <div class="dial" data-v="1">
+              <b><span>5.00</span><small>GPA of 5.00</small></b>
+            </div>
+            <div class="txt">
+              <h3>Higher Secondary School Certificate</h3>
+              <p class="lo">Police Lines School and College, Rangpur, 2022</p>
+            </div>
+          </li>
+          <li>
+            <div class="dial" data-v=".96">
+              <b><span>3.84</span><small>CGPA of 4.00</small></b>
+            </div>
+            <div class="txt">
+              <h3>B.Sc. in Software Engineering, major in cybersecurity</h3>
+              <p class="lo">Daffodil International University, 2024 to present</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="band" id="certificates">
+        <div class="bar">
+          <h2>Certificates and training</h2>
+          <div>
+            <button type="button" id="pv" aria-label="Previous certificate">
+              <svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8" /></svg></button
+            ><button type="button" id="nx" aria-label="Next certificate">
+              <svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8" /></svg>
+            </button>
+          </div>
+        </div>
+        <ul class="wall" id="wall" tabindex="0" aria-label="Certificates, scroll sideways"></ul>
+        <ul class="sec" id="courses"></ul>
+        <dialog id="big" aria-label="Certificate">
+          <img id="bigimg" alt="" />
+          <form method="dialog"><button class="btn">Close</button></form>
+        </dialog>
+      </section>
+
+      <section class="band" id="leadership">
+        <div class="row">
+          <h2>Leadership</h2>
+          <div class="pair">
+            <div>
+              <h3>Treasurer, SQAT Club</h3>
+              <p class="lo">
+                Software Quality Assurance and Testing Club, DIU. I manage club finances, budgets, expense
+                approvals and sponsorship coordination.
+              </p>
+            </div>
+            <div>
+              <h3>Organizing committee, 1st SQAT Summit 2026</h3>
+              <p class="lo">Supported event planning, financial coordination and logistics.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <h2 id="volunteering">Volunteering</h2>
+          <div class="passes" id="passes"></div>
+        </div>
+        <div class="row">
+          <h2>Awards</h2>
+          <div class="pair">
+            <div>
+              <h3>Presentation Master 2025</h3>
+              <p class="lo">Runner-up</p>
+            </div>
+            <div>
+              <h3>Best Library User</h3>
+              <p class="lo">Fall 2024</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band" id="contact">
+      <canvas id="dim2" aria-hidden="true"></canvas><canvas id="lit2" aria-hidden="true"></canvas>
+      <div class="end">
+        <div id="talk">
+          <h2>Contact</h2>
+          <p>
+            I am open to cybersecurity internships and other hands-on security work. Email is the best way to
+            reach me.
+          </p>
+          <a class="mail" href="mailto:shraboni241-35-514@diu.edu.bd">shraboni241-35-514@diu.edu.bd</a>
+          <div class="acts">
+            <button class="btn" id="cvget" type="button">Download my CV</button
+            ><button class="btn alt" id="cvread" type="button">Read it here</button
+            ><button class="btn alt" id="copy" type="button" aria-live="polite">Copy email address</button>
+          </div>
+          <p id="say" aria-live="polite">Or press and hold the print until it matches.</p>
+        </div>
+        <button id="pad" type="button" aria-label="Fingerprint scanner: hold to get my CV">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g id="padp" stroke="#1746d1" stroke-width="2.6"></g>
+            <circle cx="100" cy="100" r="95" stroke="#a9d0ff" stroke-width="6" />
+            <circle
+              id="arc"
+              cx="100"
+              cy="100"
+              r="95"
+              pathLength="100"
+              stroke="#1746d1"
+              stroke-width="6"
+              stroke-dasharray="0 100"
+              transform="rotate(-90 100 100)"
+            /></svg
+          ><span id="padt">Hold for my CV</span>
+        </button>
+      </div>
+      <p class="foot">Most. Sumaiya Akter Shraboni, Bangladesh</p>
+      <dialog id="cv" aria-label="Curriculum vitae">
+        <form method="dialog"><b>My CV</b><button class="btn">Close</button></form>
+        <img
+          src="images/cv1.webp"
+          alt="CV page 1: summary, education, skills, certifications"
+          loading="lazy"
+        /><img src="images/cv2.webp" alt="CV page 2: research, projects, leadership" loading="lazy" />
+      </dialog>
+    </footer>
+    <button id="up" type="button" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 100 100" aria-hidden="true"></svg>
+    </button>
+
+    <script src="js/content.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
